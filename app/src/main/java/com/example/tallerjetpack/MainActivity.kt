@@ -34,7 +34,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// 6. Tema personalizado
 @Composable
 fun CustomTheme(content: @Composable () -> Unit) {
     MaterialTheme(
@@ -45,13 +44,11 @@ fun CustomTheme(content: @Composable () -> Unit) {
     )
 }
 
-// 1. TextoBienvenida()
 @Composable
 fun TextoBienvenida() {
     Text("Bienvenido a Jetpack Compose")
 }
 
-// 2. Texto con modificadores
 @Composable
 fun TextoModificado() {
     Text(
@@ -73,7 +70,6 @@ fun DatosPersonales() {
     }
 }
 
-// 4. Row con Spacer
 @Composable
 fun OpcionesMenu() {
     Row {
@@ -85,7 +81,6 @@ fun OpcionesMenu() {
     }
 }
 
-// 5. Texto dentro de recuadro borde azul y esquinas redondeadas
 @Composable
 fun TextoEnRecuadro() {
     Box(
@@ -97,7 +92,6 @@ fun TextoEnRecuadro() {
     }
 }
 
-// 7. Texto cursiva y tamaño 24.sp
 @Composable
 fun TextoCursiva() {
     Text(
@@ -109,9 +103,6 @@ fun TextoCursiva() {
     )
 }
 
-
-
-// 9. Imagen tamaño, circular y borde blanco
 @Composable
 fun ImagenAvatar() {
     Image(
@@ -124,7 +115,6 @@ fun ImagenAvatar() {
     )
 }
 
-// 10. Pantalla principal con imagen centrada, título grande y subtítulo cursiva
 @Composable
 fun PantallaPrincipal() {
     Column(
@@ -152,7 +142,6 @@ fun PantallaPrincipal() {
     }
 }
 
-// Para probar todo junto, puedes usar este Composable en tu MainActivity.
 @Composable
 fun DemoCompose() {
     CustomTheme {
